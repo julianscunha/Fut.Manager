@@ -20,6 +20,7 @@ A persistência utiliza o **Supabase (@supabase/supabase-js)** para interagir co
 - Não há arquivo JSON local; toda a operação ocorre no banco.
 - O mapeamento entre `snake_case` (DB) e `camelCase` (Code) é genérico, facilitando a manutenção e a sincronização de dados.
 - Não utiliza chaves estrangeiras (FKs); a integridade referencial é gerenciada em nível de código (aplicação).
+- **Tipos JSON nativo no Postgres:** Colunas JSON (teams, ratings, history etc.) são do tipo nativo `jsonb` do Postgres. O Supabase já desserializa esses valores automaticamente para arrays/objetos JS ao ler e aceita objetos JS ao gravar. Uma correção anterior tentava aplicar `JSON.stringify()` manual antes do upsert, o que causava *double-encoding* (o array virava string antes da gravação, e o Supabase armazenava um wrapper incorreto na coluna). Esse problema foi revertido no commit `49b4eda` — o Supabase já gerencia o jsonb corretamente por conta própria.
 
 ## Autenticação (`server/auth.ts`)
 O sistema utiliza um esquema de autenticação própria (bcrypt + JWT), e **não** o Supabase Auth.
