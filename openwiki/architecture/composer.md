@@ -1,7 +1,8 @@
 ---
 type: "Reference"
 title: "Esboço da Arquitetura do Home Composer"
-openwiki_generated: true
+description: Blueprint definitivo e especificação de arquitetura de software para o Home Composer, a engine de composição tridimensional inteligente que orquestra a experiência da Home Page do Fut.Manager.
+tags: [architecture, composer, home-dynamic]
 ---
 
 # Home Composer Architecture Blueprint

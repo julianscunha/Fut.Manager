@@ -1,7 +1,8 @@
 ---
 type: "Referência"
 title: "Hardening de Segurança Operacional"
-openwiki_generated: true
+description: "Auditoria de segurança que encontrou e corrigiu, antes de expor o sistema publicamente, oito vulnerabilidades críticas e de alto risco, com contexto do problema, solução implementada e validação de cada correção."
+tags: [security, hardening, auth, audit]
 ---
 
 # Hardening de Segurança Operacional

@@ -1,7 +1,8 @@
 ---
 type: "Referência"
 title: "Design do Motor Dinâmico da Home"
-openwiki_generated: true
+description: Especificação completa da nova Home Dinâmica do Fut.Manager, blueprint oficial para implementação visual da Sprint 1, focado na experiência mobile-first e matriz de visibilidade por estado da rodada.
+tags: [ui, ux, home-dynamic, state-machine]
 ---
 
 # Design do Motor Dinâmico da Home
