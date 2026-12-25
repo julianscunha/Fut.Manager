@@ -1,7 +1,8 @@
 ---
 type: "Referência"
 title: "Guia de Direção de Arte e Visual System"
-openwiki_generated: true
+description: Diretrizes estéticas e direção de arte oficial para a Home Dinâmica do Fut.Manager, manual visual obrigatório para construção das interfaces, garantindo consistência, emoção esportiva e alta legibilidade.
+tags: [design, visual-system, home-dynamic, ui]
 ---
 
 # Guia de Direção de Arte e Visual System

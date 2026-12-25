@@ -18,6 +18,8 @@ Toda a lógica de API (`/api/*`) reside em `server.ts`. O backend não utiliza r
 ## Persistência (`server/db.ts`)
 A persistência utiliza o **Supabase (@supabase/supabase-js)** para interagir com o Postgres.
 - Não há arquivo JSON local; toda a operação ocorre no banco.
+- As colunas JSON (teams, ratings, history etc.) são `jsonb` nativo no Postgres — o Supabase já desserializa automaticamente para array/objeto JS. `objToRow`/`rowToObj` fazem **apenas** o mapeamento de chaves `snake_case`↔`camelCase`: não reintroduza `JSON.stringify`/`JSON.parse` ali, pois isso gera double-encoding na escrita (foi exatamente o que causou o erro `o.teams.map is not a function`).
+- Colunas `order` e `all` são palavras reservadas do Postgres e mapeiam para `display_order` / `all_enabled` via `overrides` no `GENERIC_TABLES`.
 - O mapeamento entre `snake_case` (DB) e `camelCase` (Code) é genérico, facilitando a manutenção e a sincronização de dados.
 - Não utiliza chaves estrangeiras (FKs); a integridade referencial é gerenciada em nível de código (aplicação).
 

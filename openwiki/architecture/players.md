@@ -1,12 +1,8 @@
 ---
-type: Player Logic
----
+type: Lógica de Jogadores
 title: Lógica de Posição de Jogadores e Atribuição Tática
-
 description: Documenta como as posições dos jogadores (primaryPosition vs secondaryPositions) são gerenciadas e atribuídas para composição de equipe, incluindo restrições táticas e lógica de validação.
-
 tags: [player-logic, positions, tactics, assignment]
-
 ---
 
 # Lógica de Posição de Jogadores e Atribuição Tática
